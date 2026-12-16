@@ -264,6 +264,8 @@ https://drive.google.com/drive/folders/1a6yFDXUcs9eWeViIWxTsZNAoCryv1oIs?usp=sha
 
 Demo video: https://drive.google.com/file/d/1Vk9lSBtoVbpQLHH30gmawWEDjoHQON0W/view?usp=drive_link
 
+Design Document: https://docs.google.com/document/d/19pOCxWKX_zCd66IIT7TY8jsmvriBFfbB/edit?usp=drivesdk&ouid=113669305817597763541&rtpof=true&sd=true
+
 
 ## 12. Team Information
 Team ID: T027
